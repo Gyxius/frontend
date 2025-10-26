@@ -48,3 +48,36 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+# Expo React Native Frontend
+
+This project was created using Expo for Android with React Native.
+
+## Getting Started
+
+1. Install dependencies (already done):
+   ```sh
+   cd frontend
+   npm install
+   ```
+2. To run on Android:
+   ```sh
+   npm run android
+   ```
+3. To run on iOS:
+   ```sh
+   npm run ios
+   ```
+4. To run on web:
+   ```sh
+   npm run web
+   ```
+
+## Project Structure
+- `App.js`: Main application entry point
+- `package.json`: Project configuration and scripts
+
+## Notes
+- Make sure you have Android Studio or an Android emulator set up for Android development.
+- For iOS, you need a Mac with Xcode installed.
+- For more Expo documentation, visit [Expo Docs](https://docs.expo.dev/).
