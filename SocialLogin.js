@@ -21,7 +21,7 @@ export function SocialLogin({ navigation }) {
     }
     setLoading(true);
     try {
-      const response = await fetch("http://192.168.1.25:8000/login", {
+      const response = await fetch("http://172.10.11.30:8000/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ username: userName, password }),
